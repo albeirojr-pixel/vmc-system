@@ -1,0 +1,16 @@
+# FRONTEND
+frontend/node_modules
+frontend/dist
+
+# BACKEND
+backend/venv
+backend/__pycache__
+
+# ENV
+backend/.env
+
+# VSCODE
+.vscode
+
+# OS
+.DS_Store
